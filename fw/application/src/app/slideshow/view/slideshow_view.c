@@ -3,8 +3,8 @@
 #include "nrf_pwr_mgmt.h"
 
 static void slideshow_view_on_draw(mui_view_t *p_view, mui_canvas_t *p_canvas) {
-    mui_canvas_draw_utf8(p_canvas, 0, 10, "This app was edited by...");
-    mui_canvas_draw_utf8(p_canvas, 0, 0, "dathanp15-afk!");
+    mui_canvas_draw_utf8(p_canvas, 1, 10, "This app was edited!");
+    mui_canvas_draw_utf8(p_canvas, 5, 20, "dathanp15-afk");
 }
 
 static void slideshow_view_on_input(mui_view_t *p_view, mui_input_event_t *event) {
