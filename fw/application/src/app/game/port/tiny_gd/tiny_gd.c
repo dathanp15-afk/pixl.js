@@ -160,10 +160,10 @@ int tiny_gd_run(void) {
       }
 
       uint8_t crashed = 0;
-      for (int px = PLAYER_X + 1; px <= PLAYER_X + 6; px++) {
+          for (int px = PLAYER_X + 2; px <= PLAYER_X + 5; px++) {
         uint8_t tile = get_tile_at(scroll_x + px);
         if (tile == 1) {
-          if (player_y + PLAYER_SIZE > 50) crashed = 1;
+        if (player_y + PLAYER_SIZE > 51) crashed = 1;
         } else if (tile == 2) {
           if (player_y + PLAYER_SIZE > 48) {
             if (vel_y_fp >= 0 && (prev_y + PLAYER_SIZE) <= 50) {
