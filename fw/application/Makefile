@@ -243,6 +243,7 @@ SRC_FILES += \
   $(PROJ_DIR)/app/game/port/tiny_arkanoid/tiny_arkanoid.c \
   $(PROJ_DIR)/app/game/port/tiny_tris/tiny_tris.c \
   $(PROJ_DIR)/app/game/port/pixl_analyzer/pixl_analyzer.c \
+  $(PROJ_DIR)/app/game/port/tiny_gd/tiny_gd.c \
   $(PROJ_DIR)/app/amiibolink/app_amiibolink.c \
   $(PROJ_DIR)/app/amiibolink/view/amiibolink_view.c \
   $(PROJ_DIR)/app/amiibolink/scene/amiibolink_scene.c \
@@ -584,6 +585,7 @@ INC_FOLDERS += \
   $(PROJ_DIR)/app/game/port/tiny_arkanoid \
   $(PROJ_DIR)/app/game/port/tiny_tris \
   $(PROJ_DIR)/app/game/port/pixl_analyzer \
+  $(PROJ_DIR)/app/game/port/tiny_gd \
   $(PROJ_DIR)/app/amiibolink \
   $(PROJ_DIR)/app/amiibolink/view \
   $(PROJ_DIR)/app/amiibolink/scene \
