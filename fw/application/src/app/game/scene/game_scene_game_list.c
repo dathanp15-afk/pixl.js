@@ -16,6 +16,7 @@
 #include "tiny_tris.h"
 #include "pixl_analyzer.h"
 #include "i18n/language.h"
+#include "tiny_gd.h"
 
 #define ICON_FOLDER 0xe1d6
 #define ICON_FILE 0xe1ed
