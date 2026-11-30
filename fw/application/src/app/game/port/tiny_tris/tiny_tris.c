@@ -368,7 +368,7 @@ void Game_Play_TTRIS(void) {
         SND_TTRIS(2);
     }
     if (Level_TTRIS < 21) {
-        Level_Speed_ADJ_TTRIS = map(Level_TTRIS, 0, 20, 11, 1);
+        Level_Speed_ADJ_TTRIS = map(Level_TTRIS, 0, 20, 22, 1);
     }
 }
 
