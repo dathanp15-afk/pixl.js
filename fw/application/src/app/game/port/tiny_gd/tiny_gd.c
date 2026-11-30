@@ -4,9 +4,9 @@
 #define GROUND_Y      56
 #define PLAYER_X      24
 #define PLAYER_SIZE   8
-#define GRAVITY       4     // 4/4 = 1.0 px/frame^2 (snappy fall)
-#define JUMP_VEL     -12    // -12/4 = -3.0 px/frame (lower, tighter jump)
-#define MAX_FALL      28    // 28/4 = 7 px/frame max fall
+#define GRAVITY       3     // Snappy gravity
+#define JUMP_VEL     -21    // 15px peak height (clean triple-spike clearance)
+#define MAX_FALL      24    // Terminal fall speed
 #define TOTAL_TILES   240   // 240 * 8px = 1920px level length
 #define LEVEL_LENGTH  (TOTAL_TILES * 8)
 
