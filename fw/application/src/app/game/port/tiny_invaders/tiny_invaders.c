@@ -160,8 +160,8 @@ int tiny_invaders_run(void) {
             if (((space.MonsterGroupeXpos >= 26) && (space.MonsterGroupeXpos <= 28)) &&
                 (space.MonsterGroupeYpos == 2) && (space.DecalageY8 == 4))
                 space.UFOxPos = 127;
-            if (VarPot > (ShipPos + 2)) ShipPos = ShipPos + ((VarPot - ShipPos) / 3);
-            if (VarPot < (ShipPos - 2)) ShipPos = ShipPos - ((ShipPos - VarPot) / 3);
+            if (VarPot > (ShipPos + 2)) ShipPos = ShipPos + ((VarPot - ShipPos) / 5);
+            if (VarPot < (ShipPos - 2)) ShipPos = ShipPos - ((ShipPos - VarPot) / 5);
             if (ShipDead != 1) {
                 if (space.frame < space.frameMax)
                     space.frame++;
@@ -177,10 +177,10 @@ int tiny_invaders_run(void) {
                 }
 
                 if (JOY_left_pressed()) {
-                    if (VarPot > 5) VarPot = VarPot - 6;
+                    if (VarPot > 5) VarPot = VarPot - 4;
                 }
                 if (JOY_right_pressed()) {
-                    if (VarPot < 108) VarPot = VarPot + 6;
+                    if (VarPot < 108) VarPot = VarPot + 4;
                 }
                 if ((JOY_act_pressed()) && (MyShootReady == SHOOTS)) {
                     JOY_sound(200, 4);
