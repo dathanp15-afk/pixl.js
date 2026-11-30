@@ -28,7 +28,7 @@ const mini_app_t* mini_app_registry[] = {
 #endif
 #ifdef APP_GAME_ENABLE
     &app_game_info,
-    &app_slideshow_info,
+   // &app_slideshow_info,
 #endif
 #ifdef APP_LEGLAMIIBO_ENABLE
     &app_ble_info, 
