@@ -4,8 +4,8 @@
 #define GROUND_Y      56
 #define PLAYER_X      24
 #define PLAYER_SIZE   8
-#define GRAVITY       1
-#define JUMP_VEL     -6
+#define GRAVITY       0.75
+#define JUMP_VEL     -3
 #define LEVEL_LENGTH  1600
 
 // Simple repeating obstacle pattern: 0 = empty, 1 = spike, 2 = platform block
@@ -124,7 +124,7 @@ int tiny_gd_run(void) {
         if (vel_y > 6) vel_y = 6;
       }
       player_y += vel_y;
-      scroll_x += 2;
+      scroll_x += 3;
 
       // Floor collision
       on_ground = 0;
@@ -176,7 +176,7 @@ int tiny_gd_run(void) {
       }
 
       draw_frame(player_y, scroll_x, progress, 0);
-      JOY_DLY_ms(22);
+      JOY_DLY_ms(30);
       JOY_idle();
       if (JOY_exit()) return 0;
     }
