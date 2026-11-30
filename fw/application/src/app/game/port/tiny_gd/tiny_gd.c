@@ -11,7 +11,7 @@
 #define LEVEL_LENGTH  (TOTAL_TILES * 8)
 
 // 8 curated, guaranteed-beatable 8-tile chunks (0 = empty, 1 = spike, 2 = block)
-static const uint8_t CHUNKS = {
+static const uint8_t CHUNKS[8][8] = {
   {0, 0, 1, 0, 0, 0, 0, 0}, // Single spike
   {0, 0, 1, 1, 0, 0, 0, 0}, // Double spike
   {0, 1, 1, 1, 0, 0, 0, 0}, // Triple spike
